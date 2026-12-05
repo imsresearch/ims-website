@@ -35,6 +35,8 @@ import ArchivePages from "./pages/archive-pages.jsx";
 import ARCHIVEMainWithTSE from "./pages/archive/main-with-TSE.jsx";
 import ARCHIVECIV from "./pages/archive/civ.jsx";
 import ARCHIVETSE from "./pages/archive/systems-event.jsx";
+import ARCHIVEPublishWithUs from "./pages/archive/publish-with-us.jsx";
+
 
 import NotFound from "./pages/404.jsx";
 
@@ -148,6 +150,7 @@ export default function App() {
                 <Route exact path="/archive/tse" component={ARCHIVETSE} />
                 <Route exact path="/archive/civ" component={ARCHIVECIV} />
                 <Route exact path="/archive/tse-main" component={ARCHIVEMainWithTSE} />
+                <Route exact path="/archive/publish-with-us" component={ARCHIVEPublishWithUs} />
 
                 <Route path="/:imsc" component={ImscRedirect} />
 

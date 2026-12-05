@@ -26,6 +26,10 @@ export default function ArchivePages() {
                 <p><a href="/archive/tse">The Systems Experiment</a></p>
                 <p><a href="/archive/civ">CIV (Co-operation, the IMS, and Ventures)</a></p>
             </div>
+            <div style={{padding: "1rem 5vw"}}>
+                <h2>PubDep</h2>
+                <p><a href="/archive/publish-with-us">Publish with us</a></p>
+            </div>
             <Footer/>
         </>
     );
