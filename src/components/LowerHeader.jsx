@@ -80,6 +80,8 @@ export default function LowerHeader() {
                                         <a href="/pubdep/editor-checklist">Editor checklist</a>
 
                                         <a href="/pubdep/table-of-articles">Table of published articles</a>
+
+                                        <a href="/pubdep/peer-review">Peer reviewer criteria</a>
                                     </div>
                                 )}
                             </div>

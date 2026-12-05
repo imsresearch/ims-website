@@ -151,6 +151,10 @@ export default function PubDep() {
                     <p>Read the author's rights to privacy when publishing with the IMSPD</p>
                     <hr className="small-hr" />
                     <h3>
+                        <a href="/pubdep/peer-review">Peer reviewer criteria</a> • /pubdep/peer-review
+                    </h3>
+                    <p>Access the peer reviewer criteria for reviewing manuscripts</p>
+                    <h3>
                         <a href="/pubdep/editor-checklist">Editor guide checklist</a> • /pubdep/editor-checklist
                     </h3>
                     <p>A checklist guide for editors while working</p>
