@@ -50,21 +50,21 @@ export default function PubDepApplications() {
                             </ul>
                         </div>
                     </div>
-                    <div className="reporter-job-description">
-                        <h2>Reporter</h2>
+                    <div className="writer-job-description">
+                        <h2>Writers</h2>
                         <div className="job-short-description">
                             <p>
-                                Reporters are the cornerstone of the Press Sub-department and make sure important Minecraft Theory related news is written up and shared — not only to the IMS community — but beyond, to other IMS adjacent communities too.
+                                Writers are the cornerstone of the Press Sub-department and make sure important Minecraft Theory related news is written up and shared — not only to the IMS community — but beyond, to other IMS adjacent communities too.
                                 <br />
                                 <br />
-                                Neutrality, truth, and journalistic standards are important things to keep in mind in this role.
+                                Truth, good-faith, and journalistic standards are important things to keep in mind in this role.
                             </p>
                         </div>
                         <div className="job-responsibilities">
                             <p className="job-responsibilities-title">Responsibilities</p>
                             <ul>
                                 <li>Seek out Minecraft Theory related news and write about them</li>
-                                <li>Ensure a neutral tone and that facts stated are correct</li>
+                                <li>Ensure the correct tone is used for the article and that facts stated are correct</li>
                                 <li>Communicate with the Press Co-ordiantor (PCo) about your current work</li>
                                 <li>Link news back to M(S)T to appeal to our audience</li>
                             </ul>
@@ -75,34 +75,6 @@ export default function PubDepApplications() {
                                 <li>Have (almost) total freedom on what you write about</li>
                                 <li>Get to talk to different people form many different communities</li>
                                 <li>Write about under-represented topics of your own choosing</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div className="columnist-job-description">
-                        <h2>Columnist</h2>
-                        <div className="job-short-description">
-                            <p>
-                                Columnists are dedicated writers for the IMSPD who give their expert thoughts on MST news, current events, and other topics.
-                                <br />
-                                <br />
-                                They are the people keeping things engaging, expanding the library of published opinion in the IMS, and allowing conversation to spark in the IMS, and communities beyond.
-                            </p>
-                        </div>
-                        <div className="job-responsibilities">
-                            <p className="job-responsibilities-title">Responsibilities</p>
-                            <ul>
-                                <li>Seek out Minecraft Theory related news and write about them</li>
-                                <li>Be respectful, truthful, and professional</li>
-                                <li>Give your opinion on controversial and intersting topics</li>
-                                <li>Keep your audience engaged</li>
-                            </ul>
-                        </div>
-                        <div className="job-benefits">
-                            <p className="job-benefits-title">Benefits</p>
-                            <ul>
-                                <li>Have total freedom on what you write about</li>
-                                <li>Can become well known in the IMS for your articles</li>
-                                <li>Have your voice heard by a large audience</li>
                             </ul>
                         </div>
                     </div>

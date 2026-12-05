@@ -22,7 +22,7 @@
 
 .job-descriptions{
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
     padding: 0 5vw;
 }
 
@@ -39,7 +39,7 @@
     text-align: left;
 }
 
-.editor-job-description, .reporter-job-description, .columnist-job-description{
+.editor-job-description, .writer-job-description{
     padding: 0 1rem;
 }
 
@@ -71,7 +71,7 @@
     text-align: center;
 }
 
-.editor-job-description, .reporter-job-description, .columnist-job-description{
+.editor-job-description, .writer-job-description{
     display: grid;
     grid-template-rows: subgrid;
     grid-row: span 4;

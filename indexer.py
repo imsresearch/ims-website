@@ -16,7 +16,7 @@ def get_title(file):
 
 for root, dirs, files in os.walk(PDF_PATHS):
     for filename in files:
-        if (filename.lower().endswith(".pdf")) and (filename.lower().startswith("j(") or filename.lower().startswith("s-")):
+        if (filename.lower().endswith(".pdf")) and (filename.lower().startswith("j(") or filename.lower().startswith("s-") or filename.lower().startswith("c-")):
             pass # DO this file
         else:
             continue

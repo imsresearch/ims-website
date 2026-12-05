@@ -204,6 +204,10 @@ export default function PubDep() {
                     <hr className="small-hr" />
 
                     <h3>Policies</h3>
+                    <small>IMPORTANT! As of December 2026, policies are internal documents for leadership use only.
+                        <br/>
+                        Staff are advised to read the guides in the Discord server and are encouraged to ask questions when doubts arise!
+                    </small>
                     <p>
                         <a href="/database/non-published/pubdep/ethics.pdf">Ethics Policy</a>
                     </p>

@@ -16,6 +16,7 @@ import PubDepApplications from "./pages/pubdep/pubdep-applications.jsx";
 import ArticlesIndex from "./pages/pubdep/articles-index.jsx";
 import GDPR from "./pages/pubdep/privacy.jsx";
 
+import PeerReviewerCriteria from "./pages/pubdep/peer-reviewer-criteria.jsx";
 import EditorChecklist from "./pages/pubdep/editor-checklist.jsx";
 import TableOfArticles from "./pages/pubdep/table-of-articles.jsx";
 
@@ -126,6 +127,7 @@ export default function App() {
                 <Route exact path="/pubdep/imspd-index" component={ArticlesIndex} />
                 <Route exact path="/pubdep/jobs" component={PubDepApplications} />
 
+                <Route exact path="/pubdep/peer-review" component={PeerReviewerCriteria} />
                 <Route exact path="/pubdep/editor-checklist" component={EditorChecklist} />
                 <Route exact path="/pubdep/table-of-articles" component={TableOfArticles} />
 
